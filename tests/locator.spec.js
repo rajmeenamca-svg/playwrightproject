@@ -10,7 +10,7 @@ test('locator' , async ({page})=>{
     await page.locator("//input[@id='loginpassword']").fill('meena');
     await page.click("button[onclick='logIn()']");
 
-    const logout=page.locator('#logout2');
+    const logout1=page.locator('#logout2');
     
     await expect(logout).toBeVisible();
 
